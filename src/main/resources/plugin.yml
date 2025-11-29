@@ -1,0 +1,14 @@
+name: PlayerStats
+version: '1.0'
+main: plugins.playerStats.PlayerStats
+api-version: '1.21'
+authors: [ czrbyn ]
+description: Xenon Cannon Jar.
+commands:
+  stats:
+    description: Show player statistics
+    usage: /stats [player]
+permissions:
+  playerstats.view.others:
+    description: Allows viewing other players' stats
+    default: op
